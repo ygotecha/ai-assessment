@@ -1,0 +1,9 @@
+PDF_PATH = "Welder_Trade_Theory.pdf"
+DB_PATH = "./chroma_db"
+EMBED_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
+OLLAMA_MODEL = "llama3.2"
+STUDY_DAYS = 30
+REVISION_DAYS = 3
+MAX_TOKENS = 512
+TOP_K_CHUNKS = 4
+REPORT_PATH = "study_plan_report.md"
